@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "echo 'Build pipeline finalised in Step 6 (Deployment).'",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/admin/:path*", "destination": "/admin/index.html" }
+  ]
+}
